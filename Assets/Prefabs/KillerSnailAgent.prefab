@@ -125,8 +125,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6676209926605163784}
   - component: {fileID: 821773268438496625}
-  - component: {fileID: 7940697991464141443}
   - component: {fileID: 850671077681546731}
+  - component: {fileID: 2389973471431093665}
   m_Layer: 0
   m_Name: KillerSnailAgent
   m_TagString: Untagged
@@ -172,18 +172,6 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 15
   m_ObstacleAvoidanceType: 4
---- !u!114 &7940697991464141443
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5225379215520768267}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c6db18e011d13de4cba6b8238f8d3dc2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyKillerSnail
 --- !u!65 &850671077681546731
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -205,6 +193,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.42863226, y: 0.79161453, z: 1.4651093}
   m_Center: {x: -0.010802507, y: 0.27751994, z: -0.029085398}
+--- !u!114 &2389973471431093665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5225379215520768267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69ea35734f314b5418d3703ea16739dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NewKillerSnail
+  enemyHealth: 0
+  enemyMovementSpeed: 0
+  enemyDamagePerSecond: 0
+  enemyAttackDistance: 0
 --- !u!1 &5485473032787144425
 GameObject:
   m_ObjectHideFlags: 0

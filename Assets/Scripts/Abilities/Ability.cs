@@ -35,7 +35,7 @@ public abstract class Ability : MonoBehaviour
             return true;
         }
 
-        EnemyKillerSnail enemySnail = target.GetComponentInParent<EnemyKillerSnail>(); 
+        NavMeshEnemy enemySnail = target.GetComponentInParent<NavMeshEnemy>(); 
 
         if (enemySnail != null)
         {
