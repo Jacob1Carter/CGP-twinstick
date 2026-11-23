@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PowerUpManager : MonoBehaviour
 {
+    public AudioClip speedStartSound;
     private PowerUp[] powerUps = new PowerUp[3];
     public int[] powerUpCount = new int[3];
     private PlayerHealth playerHealth;
@@ -42,7 +43,7 @@ public class PowerUpManager : MonoBehaviour
         if (Keyboard.current.digit2Key.wasPressedThisFrame)
             ActivatePowerUp(1);
         if (Keyboard.current.digit3Key.wasPressedThisFrame)
-            ActivatePowerUp(2);
+        ActivatePowerUp(2);
     }
 
     private void ActivatePowerUp(int powerUpIndex)
@@ -50,6 +51,7 @@ public class PowerUpManager : MonoBehaviour
         if (powerUps[powerUpIndex].isActive == false && powerUpCount[powerUpIndex] > 0) {
             powerUps[powerUpIndex].isActive = true;
             powerUpCount[powerUpIndex]--;
+            if (powerUpIndex == 2 && speedStartSound != null) AudioManager.instance.PlayClip(speedStartSound);
         }
     }
 

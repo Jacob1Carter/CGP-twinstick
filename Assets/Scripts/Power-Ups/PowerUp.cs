@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class PowerUp
 {
+    public AudioClip startSound;
     public string powerUpName;
     public float durationSeconds;
     public float activeSeconds;

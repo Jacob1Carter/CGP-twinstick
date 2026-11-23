@@ -2242,7 +2242,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3eb4bc945039fa14ca08c0045915e1eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AbilityFiring
-  ability: {fileID: 2973345162444729241, guid: 4fb97abd72829ba42bee4f696d270af5, type: 3}
+  ability: {fileID: 1197142826378708903, guid: 705134ac7295e404abe731ffe8a83f8f, type: 3}
 --- !u!1001 &971440200
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4785,6 +4785,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c36ba0574468344395f3ed330d5b555, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PowerUpManager
+  speedStartSound: {fileID: 8300000, guid: 9191b97c9aa2f3741863269b7c6a2d19, type: 3}
   powerUpCount: 000000000000000000000000
 --- !u!1001 &1866752778
 PrefabInstance:

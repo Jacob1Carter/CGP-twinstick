@@ -167,6 +167,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fd90dce822b663c4a9c5c3f5be68f80d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StandardBolt
+  shootSound: {fileID: 8300000, guid: 99514f03e779e7b49952ec25c136f04a, type: 3}
   projectile: {fileID: 6607638808249611740}
   speed: 12
   damage: 15

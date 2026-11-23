@@ -3,6 +3,7 @@ using UnityEngine;
 
 public abstract class Ability : MonoBehaviour
 {
+    public AudioClip shootSound;
     public GameObject projectile;
     public float speed;
     [SerializeField] private float damage;
