@@ -37,4 +37,10 @@ public class NavMeshEnemy : EnemyBase
         Debug.Log("NavMesh update");
     }
 
+    public override void SetEnemySpeed(float num, string method)
+    {
+        if (method == "set") agent.speed = num;
+        if (method == "add") agent.speed += num;
+        if (method == "mult") agent.speed *= num;
+    }
 }

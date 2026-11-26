@@ -15,7 +15,7 @@ public class AbilityFiring : MonoBehaviour
         {
             GameObject projectile = Instantiate(ability.projectile, transform.position, transform.rotation);
 
-            AudioManager.instance.PlayClip(ability.shootSound);
+            if (AudioManager.instance != null) AudioManager.instance.PlayClip(ability.shootSound);
 
             Rigidbody rb = projectile.GetComponent<Rigidbody>();
             rb.AddForce(transform.forward * ability.speed, ForceMode.Impulse);

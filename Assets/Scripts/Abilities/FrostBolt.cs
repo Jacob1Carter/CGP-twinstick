@@ -9,11 +9,11 @@ public class FrostBolt : Ability
     {
         base.ApplyEffect(target);
 
-        EnemyBlob enemyBlob = target.GetComponentInParent<EnemyBlob>(); 
+        NewEnemyExploder enemyExploder = target.GetComponentInParent<NewEnemyExploder>(); 
 
-        if (enemyBlob != null)
+        if (enemyExploder != null)
         {
-            enemyBlob.setSpeed(slowSpeed, "mult");
+            enemyExploder.SetEnemySpeed(slowSpeed, "mult");
         }
 
         NavMeshAgent snailAgent = target.GetComponent<NavMeshAgent>();

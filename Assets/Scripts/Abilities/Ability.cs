@@ -27,19 +27,11 @@ public abstract class Ability : MonoBehaviour
 
     private bool ApplyDamage(GameObject target)
     {
-        EnemyBlob enemyBlob = target.GetComponentInParent<EnemyBlob>(); 
+        EnemyBase enemy = target.GetComponentInParent<EnemyBase>(); 
 
-        if (enemyBlob != null)
+        if (enemy != null)
         {
-            enemyBlob.TakeDamage(damage);
-            return true;
-        }
-
-        NavMeshEnemy enemySnail = target.GetComponentInParent<NavMeshEnemy>(); 
-
-        if (enemySnail != null)
-        {
-            enemySnail.TakeDamage(damage);
+            enemy.TakeDamage(damage);
             return true;
         }
 

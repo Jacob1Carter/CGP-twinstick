@@ -30,7 +30,7 @@ public abstract class EnemyBase : MonoBehaviour
 
     protected float DistanceToPlayer()
     {
-        return Vector3.Distance(this.transform.position, playerTransform.position);
+        return Vector3.Distance(transform.position, playerTransform.position);
     }
 
     protected virtual void DamagePlayer()
@@ -46,6 +46,13 @@ public abstract class EnemyBase : MonoBehaviour
         {
             Destroy(gameObject);
         }
+    }
+
+    public virtual void SetEnemySpeed(float num, string method)
+    {
+        if (method == "set") enemyMovementSpeed = num;
+        if (method == "add") enemyMovementSpeed += num;
+        if (method == "mult") enemyMovementSpeed *= num;
     }
 }
 

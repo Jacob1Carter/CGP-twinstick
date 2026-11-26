@@ -4862,10 +4862,10 @@ GameObject:
   - component: {fileID: 9184977718778105413}
   - component: {fileID: 227830627047655039}
   - component: {fileID: 5283264015468827752}
-  - component: {fileID: 1741609195993157522}
   - component: {fileID: 6625813828853914570}
+  - component: {fileID: 6541498716514406174}
   m_Layer: 0
-  m_Name: EnemyBlob 1
+  m_Name: EnemyExploder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4880,7 +4880,7 @@ Transform:
   m_GameObject: {fileID: 689616157725245880}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.6752405, y: 1.3259475, z: 5.387375}
+  m_LocalPosition: {x: -8.6752405, y: 0, z: 5.387375}
   m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -4966,24 +4966,6 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &1741609195993157522
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 689616157725245880}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 21582fa851bd2fd4288f9bd39fac1188, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyBlob
-  enemyHealth: 30
-  enemyMovementSpeed: 2
-  enemyDamagePerSecond: 10
-  enemyAttackDistance: 2
-  moveDirection: {x: 1, y: 0, z: 1}
-  explosionFx: {fileID: 383524510362040045}
 --- !u!54 &6625813828853914570
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -5009,8 +4991,25 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 112
+  m_Constraints: 116
   m_CollisionDetection: 0
+--- !u!114 &6541498716514406174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 689616157725245880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30d08bcfe6b123d2a961407fd7fb8bea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NewEnemyExploder
+  enemyHealth: 30
+  enemyMovementSpeed: 4
+  enemyDamagePerSecond: 10
+  enemyAttackDistance: 2
+  explosionFx: {fileID: 383524510362040045}
 --- !u!1 &6794556075704840117
 GameObject:
   m_ObjectHideFlags: 0

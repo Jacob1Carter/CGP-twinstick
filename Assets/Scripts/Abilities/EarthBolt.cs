@@ -7,11 +7,11 @@ public class EarthBolt : Ability
     {
         base.ApplyEffect(target);
 
-        EnemyBlob enemyBlob = target.GetComponentInParent<EnemyBlob>(); 
+        NewEnemyExploder enemyExploder = target.GetComponentInParent<NewEnemyExploder>(); 
 
-        if (enemyBlob != null)
+        if (enemyExploder != null)
         {
-            enemyBlob.setSpeed(0, "set");
+            enemyExploder.SetEnemySpeed(0, "set");
         }
 
         NavMeshAgent snailAgent = target.GetComponent<NavMeshAgent>();
