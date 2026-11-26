@@ -11,7 +11,9 @@ public class EnemySpawnManager : MonoBehaviour
     [SerializeField] private GameObject[] spawnPoints;
     [SerializeField] private GameObject enemy;
     [SerializeField] private float spawnDelay;
+    // [SerializeField] bool debug;
     private List<GameObject> enemies = new List<GameObject>();
+    private Transform playerTransform;
 
     IEnumerator SpawnEnemies()
     {
@@ -20,8 +22,14 @@ public class EnemySpawnManager : MonoBehaviour
             for (int i=0; i < spawnPoints.Length; i++)
             {
                 Transform spawnPoint = spawnPoints[i].transform;
-                GameObject newEnemy = Instantiate(enemy, spawnPoint.position, spawnPoint.rotation);
-                enemies.Add(newEnemy);
+                float distanceToPlayer = Vector3.Distance(spawnPoint.position, playerTransform.position);
+                // if (debug) Debug.Log("Spawnpoint: " + i + "\nDistance to player: " + distanceToPlayer);
+                if (distanceToPlayer > 3)
+                {
+                    GameObject newEnemy = Instantiate(enemy, spawnPoint.position, spawnPoint.rotation);
+                    enemies.Add(newEnemy);
+                    // if (debug) Debug.Log("Enemy spawned at: " + i + " (" + enemy.GetType() + ") ");
+                }
                 yield return new WaitForSeconds(spawnDelay);
             }
         }
@@ -53,6 +61,7 @@ public class EnemySpawnManager : MonoBehaviour
 
     private void Start()
     {
+        playerTransform = GameObject.Find("Player").GetComponent<Transform>();
         StartCoroutine(SpawnEnemies());
     }
 }

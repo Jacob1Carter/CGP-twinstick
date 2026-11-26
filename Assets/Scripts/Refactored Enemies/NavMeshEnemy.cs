@@ -19,7 +19,6 @@ public class NavMeshEnemy : EnemyBase
         agent.speed = enemyMovementSpeed;
         Quaternion initialYaw = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
         rotationOffset = Quaternion.Inverse(initialYaw) * transform.rotation;
-        Debug.Log("Started");
     }
 
     protected override void MoveEnemy()
@@ -35,7 +34,6 @@ public class NavMeshEnemy : EnemyBase
     {
         Quaternion agentYaw = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
         transform.rotation = agentYaw * rotationOffset;
-        Debug.Log("NavMesh update");
     }
 
     public override void SetEnemySpeed(float num, string method)

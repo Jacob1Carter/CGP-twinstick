@@ -27,7 +27,6 @@ public class PowerUp
         if (activeSeconds <= 0)
         {
             isActive = false;
-            Debug.Log(powerUpName + " deactivated");
             activeSeconds = durationSeconds;
         }
         else
