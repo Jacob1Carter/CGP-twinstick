@@ -3,7 +3,7 @@ using UnityEngine;
 public abstract class EnemyBase : MonoBehaviour
 {
     protected abstract void AttackPlayer();
-
+    protected abstract void MoveEnemy();
     [SerializeField] protected float enemyHealth;
     [SerializeField] protected float enemyMovementSpeed;
     [SerializeField] protected float enemyDamagePerSecond;
@@ -20,6 +20,7 @@ public abstract class EnemyBase : MonoBehaviour
 
     protected virtual void Update()
     {
+        MoveEnemy();
         if (DistanceToPlayer() <= enemyAttackDistance)
         {
             AttackPlayer();

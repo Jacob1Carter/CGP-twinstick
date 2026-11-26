@@ -11,7 +11,7 @@ public class EarthBolt : Ability
 
         if (enemyBlob != null)
         {
-            enemyBlob.speedMult = 0;
+            enemyBlob.setSpeed(0, "set");
         }
 
         NavMeshAgent snailAgent = target.GetComponent<NavMeshAgent>();

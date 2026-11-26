@@ -4978,6 +4978,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21582fa851bd2fd4288f9bd39fac1188, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBlob
+  enemyHealth: 30
+  enemyMovementSpeed: 2
+  enemyDamagePerSecond: 10
+  enemyAttackDistance: 2
   moveDirection: {x: 1, y: 0, z: 1}
   explosionFx: {fileID: 383524510362040045}
 --- !u!54 &6625813828853914570

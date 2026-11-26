@@ -205,10 +205,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69ea35734f314b5418d3703ea16739dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewKillerSnail
-  enemyHealth: 0
-  enemyMovementSpeed: 0
-  enemyDamagePerSecond: 0
-  enemyAttackDistance: 0
+  enemyHealth: 100
+  enemyMovementSpeed: 2
+  enemyDamagePerSecond: 15
+  enemyAttackDistance: 2
 --- !u!1 &5485473032787144425
 GameObject:
   m_ObjectHideFlags: 0

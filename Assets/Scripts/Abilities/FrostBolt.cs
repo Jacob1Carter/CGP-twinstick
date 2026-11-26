@@ -13,7 +13,7 @@ public class FrostBolt : Ability
 
         if (enemyBlob != null)
         {
-            enemyBlob.speedMult *= slowSpeed;
+            enemyBlob.setSpeed(slowSpeed, "mult");
         }
 
         NavMeshAgent snailAgent = target.GetComponent<NavMeshAgent>();
