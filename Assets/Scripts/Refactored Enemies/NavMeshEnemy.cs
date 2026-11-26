@@ -14,8 +14,9 @@ public class NavMeshEnemy : EnemyBase
 
     protected override void Start()
     {
-        base.Start();
         agent = GetComponent<NavMeshAgent>();
+        base.Start();
+        agent.speed = enemyMovementSpeed;
         Quaternion initialYaw = Quaternion.Euler(0f, transform.eulerAngles.y, 0f);
         rotationOffset = Quaternion.Inverse(initialYaw) * transform.rotation;
         Debug.Log("Started");

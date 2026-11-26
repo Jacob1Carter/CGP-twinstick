@@ -1,13 +1,22 @@
+using Unity.VisualScripting;
 using UnityEngine;
+
+public enum EnemyType
+{
+    KillerSnail,
+    EnemyExploder
+}
 
 public abstract class EnemyBase : MonoBehaviour
 {
+    [SerializeField] protected EnemyType enemyType;
+
     protected abstract void AttackPlayer();
     protected abstract void MoveEnemy();
-    [SerializeField] protected float enemyHealth;
-    [SerializeField] protected float enemyMovementSpeed;
-    [SerializeField] protected float enemyDamagePerSecond;
-    [SerializeField] protected float enemyAttackDistance;
+    protected float enemyHealth;
+    protected float enemyMovementSpeed;
+    protected float enemyDamagePerSecond;
+    protected float enemyAttackDistance;
     
     protected Transform playerTransform;
     protected PlayerHealth playerHealth;
@@ -16,6 +25,14 @@ public abstract class EnemyBase : MonoBehaviour
     {
         playerTransform = GameObject.Find("Player").GetComponent<Transform>();
         playerHealth = GameObject.Find("Player").GetComponent<PlayerHealth>();
+
+        if (EnemySpawnManager.enemyDataMap.TryGetValue(enemyType, out EnemyStats stats))
+        {
+            enemyHealth = stats.EnemyHealth;
+            enemyAttackDistance = stats.EnemyAttackDistance;
+            enemyDamagePerSecond = stats.EnemyDamage;
+            enemyMovementSpeed = stats.EnemySpeed;
+        }
     }
 
     protected virtual void Update()

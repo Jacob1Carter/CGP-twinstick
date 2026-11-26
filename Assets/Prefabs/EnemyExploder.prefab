@@ -5005,6 +5005,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30d08bcfe6b123d2a961407fd7fb8bea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewEnemyExploder
+  enemyType: 1
   enemyHealth: 30
   enemyMovementSpeed: 4
   enemyDamagePerSecond: 10

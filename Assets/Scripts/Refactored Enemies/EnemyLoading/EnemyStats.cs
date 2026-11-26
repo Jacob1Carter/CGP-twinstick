@@ -1,16 +1,23 @@
 using UnityEngine;
 
-public class EnemyStats : MonoBehaviour
+public struct EnemyStats
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public EnemyType EnemyType;
+    
+    public string EnemyName;
+    public float EnemyHealth;
+    public float EnemySpeed;
+    public float EnemyDamage;
+    public float EnemyAttackDistance;
 
-    // Update is called once per frame
-    void Update()
+    public EnemyStats(EnemyType eType, string eName, float eHealth, float eSpeed, float eDamage, float eAttackDistance)
     {
-        
+        EnemyType = eType;
+
+        EnemyName = eName;
+        EnemyHealth = eHealth;
+        EnemySpeed = eSpeed;
+        EnemyDamage = eDamage;
+        EnemyAttackDistance = eAttackDistance;
     }
 }
